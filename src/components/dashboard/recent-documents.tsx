@@ -12,6 +12,7 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
 import { useToast } from '@/hooks/use-toast';
+import { format, parseISO } from 'date-fns';
 
 export default function RecentDocuments() {
   const { documents, deleteDocument } = useDigiVault();
@@ -40,7 +41,7 @@ export default function RecentDocuments() {
                     <div>
                       <p className="font-semibold">{doc.name}</p>
                       <p className="text-sm text-muted-foreground">
-                        Uploaded on {new Date(doc.uploadDate).toLocaleDateString()}
+                        Uploaded on {format(parseISO(doc.uploadDate), 'MM/dd/yyyy')}
                       </p>
                     </div>
                   </div>

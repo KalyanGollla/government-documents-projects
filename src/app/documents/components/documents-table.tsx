@@ -20,6 +20,7 @@ import { Button } from '@/components/ui/button';
 import { MoreHorizontal, Share2, Trash2, FileText } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import { motion } from 'framer-motion';
+import { format, parseISO } from 'date-fns';
 
 const categoryColors: { [key: string]: string } = {
   Identity: 'bg-blue-100 text-blue-800',
@@ -71,7 +72,7 @@ export function DocumentsTable() {
                     {doc.category}
                   </Badge>
                 </TableCell>
-                <TableCell>{new Date(doc.uploadDate).toLocaleDateString()}</TableCell>
+                <TableCell>{format(parseISO(doc.uploadDate), 'MM/dd/yyyy')}</TableCell>
                 <TableCell className="text-right">
                   <DropdownMenu>
                     <DropdownMenuTrigger asChild>
