@@ -20,5 +20,5 @@ export type ServiceCategory = {
   id: string;
   name: string;
   description: string;
-  icon: ForwardRefExoticComponent<Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>>;
+  icon: string;
 };

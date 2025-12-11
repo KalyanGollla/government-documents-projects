@@ -1,6 +1,5 @@
 import type { User, Document, ServiceCategory } from './types';
 import { PlaceHolderImages } from './placeholder-images';
-import { School, HeartPulse, Train, Landmark } from 'lucide-react';
 
 export const user: User = {
   name: 'Citizen User',
@@ -19,8 +18,8 @@ export const initialDocuments: Document[] = [
 ];
 
 export const serviceCategories: ServiceCategory[] = [
-  { id: '1', name: 'Education', description: 'Apply for schools, colleges, and scholarships.', icon: School },
-  { id: '2', name: 'Healthcare', description: 'Access medical records and health services.', icon: HeartPulse },
-  { id: '3', name: 'Railroads', description: 'Book tickets and manage travel documents.', icon: Train },
-  { id: '4', name: 'Other Services', description: 'Access various other citizen services.', icon: Landmark },
+  { id: '1', name: 'Education', description: 'Apply for schools, colleges, and scholarships.', icon: 'School' },
+  { id: '2', name: 'Healthcare', description: 'Access medical records and health services.', icon: 'HeartPulse' },
+  { id: '3', name: 'Railroads', description: 'Book tickets and manage travel documents.', icon: 'Train' },
+  { id: '4', name: 'Other Services', description: 'Access various other citizen services.', icon: 'Landmark' },
 ];
