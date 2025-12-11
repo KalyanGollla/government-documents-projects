@@ -73,8 +73,8 @@ export default function RecentDocuments() {
         </CardContent>
         {documents.length > 5 && (
             <div className="border-t p-4 text-center">
-                <Link href="/documents" legacyBehavior>
-                    <a className="text-sm font-medium text-primary hover:underline">View All Documents</a>
+                <Link href="/documents" className="text-sm font-medium text-primary hover:underline">
+                    View All Documents
                 </Link>
             </div>
         )}
